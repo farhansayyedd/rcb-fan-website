@@ -2,7 +2,7 @@
 
 > A premium, cinematic fan website for RCB built with HTML, CSS, and Vanilla JavaScript. Features live fixtures, real-time news, animated squad archives covering 2008–2026, and a dramatic lion-entrance animation on landing.
 
-**🔗 Live (GitHub Pages):** [farhansayyedd.github.io/Shadow-Fox/IPL-RCB](https://farhansayyedd.github.io/Shadow-Fox/IPL-RCB)
+**🔗 Live Demo:** [rcb-fanzone.vercel.app](https://rcb-fanzone.vercel.app)
 
 ---
 
@@ -126,10 +126,10 @@ IPL-RCB/
 
 ```bash
 # Clone the repo
-git clone https://github.com/farhansayyedd/Shadow-Fox.git
+git clone https://github.com/farhansayyedd/rcb-fan-website.git
 
 # Navigate to RCB project
-cd Shadow-Fox/IPL-RCB
+cd rcb-fan-website
 
 # Open in browser (no build step needed)
 # Just open index.html directly
